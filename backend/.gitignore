@@ -1,0 +1,19 @@
+# Python cache and temporary files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environment
+venv/
+*.env
+
+# Snapshots and demo videos
+snapshots/
+demo_videos/
+git commit -m "Stop tracking frontend assets"
+# YOLOv5 model file
+yolov5s.pt
+
+# OS-specific files
+.DS_Store
+Thumbs.db
